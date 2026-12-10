@@ -15,17 +15,17 @@ jq = "1.8.2" # JSON processor
 yq = "4.54.1" # YAML processor
 
 # Shell script quality tools
-shellcheck = "0.11.0"
-shfmt = "3.14.1"
+shellcheck = "0.12.0"
+shfmt = "3.15.0"
 
 # Code formatters
-prettier = "3.9.10" # Markdown, JSON, YAML formatter
-ruff = "0.17.0" # Python linter and formatter
+prettier = "3.10.2" # Markdown, JSON, YAML formatter
+ruff = "0.17.7" # Python linter and formatter
 stylua = "2.6.0" # Lua formatter
 taplo = "0.10.0" # TOML formatter
 
 # Language servers for IDE integration
-lua-language-server = "3.19.1"
+lua-language-server = "3.19.2"
 "npm:bash-language-server" = "5.8.1"
 "npm:vscode-langservers-extracted" = "4.10.0"
 
