@@ -68,7 +68,7 @@ Rules:
   POSIX shell.
 - WezTerm is the terminal, with tmux inside it (`TERM_PROGRAM=tmux`), which is
   what decides how OSC 8 hyperlinks and color actually render.
-- Editors: Neovim and VS Code.
+- Editor: VS Code.
 - Nix owns system-wide binaries under `/run/current-system/sw/bin`. mise owns
   repo-local pinned tools via shims in `~/.local/share/mise/shims`. A tool can
   exist in both at different versions. When a version matters, check which one

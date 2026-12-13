@@ -8,8 +8,7 @@ set -euo pipefail
 #   • Nix   - declared in apps/<name>/<name>.nix, on PATH everywhere else
 #
 # When the two drift you silently get a different binary depending on your
-# working directory. Neovim hit exactly this: the mise pin held 0.11.6 inside
-# the repo while Nix had already moved the system editor to 0.12.5.
+# working directory.
 #
 # Renovate skips these tools, so their mise pins move only when this check
 # reports drift after a nix:update.
@@ -29,7 +28,6 @@ NIX_BIN="${NIX_BIN:-/run/current-system/sw/bin}"
 # Tools present in both managers.
 #   <mise.toml key>|<binary name>|<apps/ module declaring the Nix side>
 DUAL_MANAGED=(
-  "aqua:neovim/neovim|nvim|apps/neovim/neovim.nix"
   "jq|jq|apps/claude/claude.nix"
   "aqua:1password/cli|op|apps/1password/1password.nix"
 )
@@ -50,7 +48,7 @@ if ! command -v mise &> /dev/null; then
 fi
 
 # Extract the first dotted version number from a --version banner.
-# Handles "NVIM v0.12.5", "jq-1.8.2", "2.39.0" alike.
+# Handles "jq-1.8.2" and "2.39.0" alike.
 extract_version() {
   grep -oE '[0-9]+\.[0-9]+(\.[0-9]+)?' | head -1
 }

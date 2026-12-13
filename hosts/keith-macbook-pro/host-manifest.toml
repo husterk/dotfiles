@@ -110,13 +110,6 @@ source = "/apps/mise/dotfiles/mise.lock"
 target = "~/.config/mise/mise.lock"
 
 [[apps]]
-modules = ["/apps/neovim/neovim.nix"]
-name = "neovim"
-[[apps.dotfiles]]
-source = "/apps/neovim/dotfiles/**/*"
-target = "~/.config/nvim/"
-
-[[apps]]
 modules = ["/apps/nix/nix.nix"]
 name = "nix"
 [[apps.dotfiles]]

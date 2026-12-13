@@ -79,7 +79,6 @@ the private overlay (see the README).
 | `lazygit`            | Terminal UI for Git                                    | Nix                | Yes      |
 | `mas`                | Mac App Store CLI                                      | Nix                | No       |
 | `mise`               | Tool version manager and task runner                   | Nix                | No       |
-| `neovim`             | Editor (LazyVim) and the Nix language server           | Nix                | Yes      |
 | `nix`                | Nix daemon settings                                    | Configuration only | Yes      |
 | `nss`                | Network Security Services libraries                    | Nix                | No       |
 | `nushell`            | Shell with structured data                             | Nix                | Yes      |
@@ -90,7 +89,7 @@ the private overlay (see the README).
 | `starship`           | Shell prompt                                           | Nix                | Yes      |
 | `stow`               | GNU Stow symlink farm manager                          | Nix                | No       |
 | `swaks`              | SMTP testing tool                                      | Nix                | No       |
-| `visual-studio-code` | Code editor                                            | Homebrew           | No       |
+| `visual-studio-code` | Code editor and the Nix language server (nixd)         | Homebrew, Nix      | No       |
 | `wezterm`            | Terminal emulator                                      | Homebrew           | Yes      |
 | `wget`               | Network downloader                                     | Nix                | Yes      |
 | `xcode`              | Apple developer tools                                  | App Store          | No       |

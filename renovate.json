@@ -27,7 +27,7 @@
     {
       "description": "Nix installs these too, and mise pins them to the version Nix provides so the repo and the system run the same binary. They move with mise run nix:update, which dev:check-tool-sync enforces.",
       "matchManagers": ["mise"],
-      "matchDepNames": ["aqua:1password/cli", "aqua:neovim/neovim", "jq"],
+      "matchDepNames": ["aqua:1password/cli", "jq"],
       "enabled": false
     }
   ]

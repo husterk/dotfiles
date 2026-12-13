@@ -36,7 +36,7 @@ If no prompt: **Cmd+Shift+P** → `Extensions: Show Recommended Extensions` → 
 
 When **Nix IDE** or other extensions prompt to install language servers, click **"Don't show again"**.
 
-_The language servers are already installed: nixd comes from Nix (`apps/neovim`) and the rest from mise. VS Code finds them on `PATH`._
+_The language servers are already installed: nixd comes from Nix (`apps/visual-studio-code`) and the rest from mise. VS Code finds them on `PATH`._
 
 ### 5. Reload Window
 
