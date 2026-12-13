@@ -29,14 +29,11 @@ lua-language-server = "3.19.1"
 "npm:bash-language-server" = "5.8.1"
 "npm:vscode-langservers-extracted" = "4.10.0"
 
-# Editor
-"aqua:neovim/neovim" = "0.12.5"
-
 # Testing
 bats = "1.14.0"
 
 # Note: Nix development tools (nixd, nixfmt, statix) are installed
-# via nix-darwin system packages, not mise. See modules/macos-base.nix
+# via nix-darwin system packages, not mise. See modules/dev-tools.nix
 
 # =========================================================================
 # Settings
