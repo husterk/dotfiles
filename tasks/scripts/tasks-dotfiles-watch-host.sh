@@ -21,7 +21,7 @@ else
   echo ""
   while true; do
     sleep 5
-    if find "$HOME/.config" -newer /tmp/dotfiles-watch-marker 2> /dev/null | grep -q .; then
+    if grep -q . < <(find "$HOME/.config" -newer /tmp/dotfiles-watch-marker 2> /dev/null); then
       echo "🔄 Change detected, capturing..."
       mise run dotfiles:capture
       echo ""
