@@ -64,7 +64,7 @@ else
     while IFS= read -r link; do
       if [ -L "$link" ]; then
         target=$(readlink "$link")
-        if echo "$target" | grep -q "dotfiles.*generated.*dotfiles"; then
+        if [[ "$target" == *dotfiles*generated*dotfiles* ]]; then
           # Check if this link belongs to this app's config directory
           rel_link="${link#"$HOME"/}"
           if [[ "$rel_link" == .config/$config_name/* ]]; then

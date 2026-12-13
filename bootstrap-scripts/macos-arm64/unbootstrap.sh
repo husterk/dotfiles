@@ -113,7 +113,7 @@ else
     log_warning "No automatic uninstaller found. Performing manual cleanup..."
 
     # Stop nix-daemon if running
-    if sudo launchctl list | grep -q nix-daemon; then
+    if grep -q nix-daemon < <(sudo launchctl list); then
       log_info "Stopping nix-daemon..."
       sudo launchctl unload /Library/LaunchDaemons/org.nixos.nix-daemon.plist 2> /dev/null || true
     fi
