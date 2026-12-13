@@ -10,7 +10,7 @@ min_version = "2026.1.2"
 # =========================================================================
 [tools]
 # Script dependencies
-"aqua:1password/cli" = "2.39.0" # 1Password CLI
+"aqua:1password/cli" = "2.42.0" # 1Password CLI
 jq = "1.8.2" # JSON processor
 yq = "4.55.1" # YAML processor
 
