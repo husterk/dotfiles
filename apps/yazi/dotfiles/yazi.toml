@@ -3,8 +3,7 @@
 refresh_threshold = 0
 
 [opener]
-# Use neovim as the default text editor
-edit = [{ run = 'nvim "$@"', block = true, for = "unix" }]
+edit = [{ run = '$EDITOR "$@"', block = true, for = "unix" }]
 
 [[plugin.prepend_fetchers]]
 group = "git"

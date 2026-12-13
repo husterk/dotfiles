@@ -1,6 +1,9 @@
-_:
+{ pkgs, ... }:
 
 {
+  # Nix language server, configured in .vscode/settings.json
+  environment.systemPackages = [ pkgs.nixd ];
+
   # =========================================================================
   # Enable Homebrew management
   # =========================================================================
