@@ -1,0 +1,8 @@
+{
+  "name": "agent-row",
+  "version": "1.0.0",
+  "description": "Draws each subagent and teammate row with its status, task, model and effort, context use, and elapsed time",
+  "author": {
+    "name": "husterk"
+  }
+}

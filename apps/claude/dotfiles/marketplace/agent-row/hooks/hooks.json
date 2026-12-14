@@ -1,0 +1,4 @@
+{
+  "description": "The agent-row hooks module",
+  "modules": ["./register.js"]
+}
