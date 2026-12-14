@@ -76,6 +76,7 @@ PAIRS = [
     ("appal", "appall"),
     ("distil", "distill"),
     ("labelled", "labeled"),
+    ("unlabelled", "unlabeled"),
     ("labelling", "labeling"),
     ("cancelled", "canceled"),
     ("cancelling", "canceling"),
