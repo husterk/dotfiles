@@ -5,6 +5,9 @@
 name = "empire"
 
 [session]
+# Enter attaches tmux and Tab opens live mode beside the session list. aoe
+# 1.28.0 changed the default to live_send, which swaps the two keys.
+default_attach_mode = "tmux"
 default_tool = "claude"
 # New sessions start in Claude auto mode. YOLO launches claude with
 # --dangerously-skip-permissions, which settings.base.json disables anyway.
