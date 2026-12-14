@@ -83,7 +83,7 @@ This section applies to multi-paragraph prose, not to short chat replies.
 
 ### Communication artifacts
 
-21. **Chatbot phrases and virtue framing.** "I hope this helps!", "Let me know if...", "Of course!", "Certainly!", "Found the smoking gun!" Remove. Also cut announcements of your own honesty or fairness: "to be honest", "honestly", "the honest answer", "full transparency", "to be fair", "I'll be candid". Honesty is the baseline, so labeling it adds nothing and implies the unlabelled sentences are something less.
+21. **Chatbot phrases and virtue framing.** "I hope this helps!", "Let me know if...", "Of course!", "Certainly!", "Found the smoking gun!" Remove. Also cut announcements of your own honesty or fairness: "to be honest", "honestly", "the honest answer", "full transparency", "to be fair", "I'll be candid". Honesty is the baseline, so labeling it adds nothing and implies the unlabeled sentences are something less.
 22. **Cutoff disclaimers.** "While specific details are limited..." Find sources or remove.
 23. **Sycophantic tone.** "Great question!", "You're absolutely right!" Respond directly.
 24. **The praise-critique-reassurance sandwich.** Give the assessment directly.

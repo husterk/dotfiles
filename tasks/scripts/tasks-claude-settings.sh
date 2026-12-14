@@ -21,7 +21,7 @@ CONFIG_ROOT="${2:?config_root required}"
 LIVE="$HOME/.claude/settings.json"
 BASE="$CONFIG_ROOT/apps/claude/settings.base.json"
 # Keys the repo used to set and has since dropped.
-RETIRED='["skipDangerousModePermissionPrompt"]'
+RETIRED='["skipDangerousModePermissionPrompt", "subagentStatusLine"]'
 
 # Act only for the checkout that deployed ~/.claude. An agent worktree running
 # dotfiles:generate must not touch the live file.

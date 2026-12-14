@@ -36,7 +36,7 @@ at all is covered by `# Code Comments` in `preferences.md`, which defaults to no
 - **Announcing your own honesty.** Cut "to be honest", "honestly", "the honest
   answer", "honest limit", "full transparency", "to be fair", "I'll be candid".
   Honesty is the baseline I already expect, so labeling it adds nothing and
-  implies the unlabelled sentences are something less. State the thing.
+  implies the unlabeled sentences are something less. State the thing.
 
 ## Sentence level
 
