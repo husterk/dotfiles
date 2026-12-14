@@ -109,7 +109,7 @@ set `CLAUDE_CODE_SUBAGENT_MODEL`.
 | Haiku 5.5  | `"haiku"`       | Read-only lookups: a search, finding files or symbols, a doc fetch and summary                      |
 | Sonnet 5.5 | `"sonnet"`      | Small work with a clear finish line I can check: a mechanical edit across files, running a command  |
 | Opus 5.5   | omit it         | Judgment: design, debugging an unknown cause, code review, a finding I will act on without checking |
-| Fable 5.1  | only on request | Extremely complex tasks. I switch the session to it myself                                          |
+| Fable 5.2  | only on request | Extremely complex tasks. I switch the session to it myself                                          |
 
 - Explore and Plan run on the session model unless you pass `model`, so pass
   `"haiku"` for a plain search.
@@ -118,8 +118,15 @@ set `CLAUDE_CODE_SUBAGENT_MODEL`.
 - Haiku can answer from memory when a search would catch a changed fact. When
   a lookup depends on a version, a price, or anything "latest", say to fetch
   or search for it even when it feels sure.
-- When unsure, stay on Opus. Never pass `model` to `babysit-ci`.
-- When a session runs on Fable 5.1, route subagents the same way.
+- When unsure, stay on Opus. Never pass `model` to `babysit-ci`, except on a
+  Fable 5.2 session.
+- On a Fable 5.2 session, pass `model: "opus"` wherever the table says to omit
+  it: Plan, Explore for anything beyond a plain search, a general-purpose
+  agent, `babysit-ci`, and any other agent the table sends to Opus. A subagent
+  started with no `model` runs on the session's model, and Fable 5.2 costs
+  twice Opus 5.5 per token. A fork always runs on the session's model and
+  ignores `model`, so start a subagent instead of a fork for work the table
+  sends to Opus. Haiku and Sonnet routing stays the same.
 
 Anthropic's Sonnet 5.5 and Haiku 5.5 guides report three habits that matter for
 a delegated task. Each model can stop to check in before the work is done, add
@@ -138,6 +145,47 @@ Haiku delegation prompt where they apply:
 
 Do not ask a Sonnet subagent to include its reasoning in the reply. That can be
 declined as reasoning extraction.
+
+# Fable 5.2 Sessions
+
+This section applies only when the environment block names `claude-fable-5-2`
+as the session's model. Every other session skips it.
+
+## Finishing work
+
+- Keep going while you still owe work I asked for. Status notes are welcome.
+  When a decision comes up partway through the work and needs me, finish every
+  part that does not depend on the answer first, then ask. When
+  `# Before Starting Work` asks you to state your understanding and ask before
+  you start, that question still comes before you build anything.
+- When you notice yourself offering to wait or inviting me to redirect you,
+  start the next part of the task instead.
+- Diagnose an ordinary obstacle before stopping for it: an error, a timeout, a
+  locked file, an empty result, a failing tool. When it is not a real blocker,
+  work through it with the access you have. Wait and retry, fix the request, or
+  use another tool or source.
+- Leave a deliberate blocker alone: a file marked not to be touched, access
+  someone withheld on purpose, a declined permission prompt, an auto mode
+  denial, or a safety guardrail. A denial arrives as a tool error and is still
+  deliberate. Say plainly what you found, and look for another safe way to
+  finish the task.
+- Stop before the task is complete only when it cannot move without me, or
+  when the blocker is deliberate. A stop another rule or skill asks for, such
+  as a question `# Before Starting Work` asks or an approval gate, is one of
+  these. A locked 1Password vault is one too.
+- None of this overrides the confirmation that risky or destructive actions
+  need.
+
+## Reports
+
+- Write a final report or handoff for an intelligent reader with little
+  context. That reader has not seen your tool calls, your reasoning, or the
+  files you opened, and may be switching in from other work.
+- Make each message stand on its own, so the reader understands it without
+  digging for other context. A reference in the first line should not need the
+  twelfth line to make sense.
+- Do not use a term or abbreviation you made up during the work. Say what the
+  thing is in words any reader would understand.
 
 # Rules
 
