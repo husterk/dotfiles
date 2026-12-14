@@ -1,0 +1,14 @@
+{
+  "name": "dotfiles",
+  "owner": {
+    "name": "husterk"
+  },
+  "description": "Mods the dotfiles repository installs into Claude Code",
+  "plugins": [
+    {
+      "name": "agent-row",
+      "source": "./agent-row",
+      "description": "Draws each subagent and teammate row with its status, task, model and effort, context use, and elapsed time"
+    }
+  ]
+}
