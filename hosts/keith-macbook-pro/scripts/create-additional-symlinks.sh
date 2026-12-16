@@ -9,8 +9,6 @@
 # Current symlinks:
 # - 1Password CLI (op): /usr/local/bin/op -> /run/current-system/sw/bin/op
 #   The 1Password desktop app integration expects op in /usr/local/bin
-# - Nushell Config: ~/.config/nushell -> ~/Library/Application Support/nushell
-#   macOS Nushell looks in Library/Application Support by default
 #
 # Usage: create-additional-symlinks.sh [username]
 # Example: create-additional-symlinks.sh keithhuster
@@ -63,7 +61,6 @@ echo ""
 
 declare -a SYMLINKS=(
   "1Password CLI|/run/current-system/sw/bin/op|/usr/local/bin/op|true"
-  "Nushell Config|${user_home}/.config/nushell|${user_home}/Library/Application Support/nushell|false"
 )
 
 # ------------------------------------------------------------------------

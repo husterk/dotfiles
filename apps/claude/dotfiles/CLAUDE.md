@@ -64,8 +64,7 @@ Rules:
   deployment, 1Password for secrets. The source of truth is
   `~/git-repos/dotfiles`, which has its own `CLAUDE.md` covering its rules.
 - **zsh is the login shell**, with starship, zoxide, fzf, syntax highlighting
-  and autosuggestions. nushell is installed but secondary. Do not assume a bare
-  POSIX shell.
+  and autosuggestions. Do not assume a bare POSIX shell.
 - WezTerm is the terminal, with tmux inside it (`TERM_PROGRAM=tmux`), which is
   what decides how OSC 8 hyperlinks and color actually render.
 - Editor: VS Code.

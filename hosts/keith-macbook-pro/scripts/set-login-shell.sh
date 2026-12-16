@@ -5,8 +5,6 @@
 # ========================================================================
 # This script sets the login shell for a user to zsh. The login shell must
 # be POSIX compatible so nix can set environment variables through it.
-# Nushell or another preferred shell can still run as the interactive shell,
-# launched by a terminal emulator such as WezTerm.
 #
 # It ensures the shell is registered in /etc/shells before changing.
 #
