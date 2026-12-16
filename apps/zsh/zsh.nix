@@ -5,9 +5,14 @@
   # Required System Packages
   # =========================================================================
 
-  environment.systemPackages = with pkgs; [
-    zsh
-  ];
+  environment = {
+    systemPackages = with pkgs; [
+      zsh
+    ];
+
+    # Lists zsh in /etc/shells, which nix-darwin deletes when no shell is set.
+    shells = [ pkgs.zsh ];
+  };
 
   # =========================================================================
   # Enable Homebrew management

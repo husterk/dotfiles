@@ -107,7 +107,7 @@ overlay, clone it to `~/git-repos/dotfiles-private` first. For a first run
 without one, use `ALLOW_PUBLIC_STUB=1 mise run setup`.
 
 On a new machine, open one more shell and run `mise run refresh`. The first
-pass skips the Nushell config link and the VS Code extensions, because
+pass skips the 1Password CLI link and the VS Code extensions, because
 their sources are not in place until the switch and deploy finish.
 
 Two settings have no declarative form, so set them by hand. `mise run verify`

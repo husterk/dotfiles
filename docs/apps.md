@@ -81,7 +81,6 @@ the private overlay (see the README).
 | `mise`               | Tool version manager and task runner                   | Nix                | No       |
 | `nix`                | Nix daemon settings                                    | Configuration only | Yes      |
 | `nss`                | Network Security Services libraries                    | Nix                | No       |
-| `nushell`            | Shell with structured data                             | Nix                | Yes      |
 | `orbstack`           | Containers and Linux VMs, plus the docker CLI          | Homebrew, Nix      | Yes      |
 | `ouch`               | Archive creation and extraction CLI                    | Nix                | No       |
 | `passenger-ide`      | IDE for C# and .NET                                    | Homebrew           | No       |

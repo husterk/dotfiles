@@ -121,13 +121,6 @@ modules = ["/apps/nss/nss.nix"]
 name = "nss"
 
 [[apps]]
-modules = ["/apps/nushell/nushell.nix"]
-name = "nushell"
-[[apps.dotfiles]]
-source = "/apps/nushell/dotfiles/**/*"
-target = "~/.config/nushell/"
-
-[[apps]]
 modules = ["/apps/orbstack/orbstack.nix"]
 name = "orbstack"
 [[apps.dotfiles]]
