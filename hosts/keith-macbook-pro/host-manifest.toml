@@ -139,6 +139,10 @@ modules = ["/apps/ouch/ouch.nix"]
 name = "ouch"
 
 [[apps]]
+modules = ["/apps/passenger-ide/passenger-ide.nix"]
+name = "passenger-ide"
+
+[[apps]]
 modules = ["/apps/ripgrep/ripgrep.nix"]
 name = "ripgrep"
 [[apps.dotfiles]]
