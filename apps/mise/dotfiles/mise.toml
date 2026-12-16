@@ -4,5 +4,8 @@ experimental = true
 # Global tools, available outside any project. mise's npm backend needs a
 # global node to install npm packages.
 [tools]
+# Major versions only: Renovate can't update an array of exact versions, but its
+# lock file maintenance moves each major to its newest release in mise.lock.
+dotnet = ["11", "10"]
 node = "26.15.0"
 "npm:cf" = "1.1.0"

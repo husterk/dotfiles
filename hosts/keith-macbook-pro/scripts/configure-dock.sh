@@ -74,6 +74,7 @@ declare -a DOCK_APPS=(
   "/Applications/WezTerm.app"
   "/Applications/Claude.app"
   "/Applications/Visual Studio Code.app"
+  "/Applications/Passenger.app"
   "/Applications/1Password.app"
   "/Applications/DaVinci Resolve.app"
   "/Applications/Insta360 Studio.app"

@@ -84,6 +84,7 @@ the private overlay (see the README).
 | `nushell`            | Shell with structured data                             | Nix                | Yes      |
 | `orbstack`           | Containers and Linux VMs, plus the docker CLI          | Homebrew, Nix      | Yes      |
 | `ouch`               | Archive creation and extraction CLI                    | Nix                | No       |
+| `passenger-ide`      | IDE for C# and .NET                                    | Homebrew           | No       |
 | `ripgrep`            | Fast recursive search                                  | Nix                | Yes      |
 | `sshpass`            | Non-interactive ssh password auth                      | Nix                | No       |
 | `starship`           | Shell prompt                                           | Nix                | Yes      |
