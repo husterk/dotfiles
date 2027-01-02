@@ -19,8 +19,8 @@ shellcheck = "0.12.0"
 shfmt = "3.15.0"
 
 # Code formatters
-prettier = "3.10.2" # Markdown, JSON, YAML formatter
-ruff = "0.17.7" # Python linter and formatter
+prettier = "3.10.3" # Markdown, JSON, YAML formatter
+ruff = "0.17.8" # Python linter and formatter
 stylua = "2.7.0" # Lua formatter
 taplo = "0.10.0" # TOML formatter
 
